@@ -1,5 +1,9 @@
 # Canadian Banking & Fintech Competitive Intelligence
-A competitive analysis of 10 Canadian chequing and savings accounts, comparing net annual cost for three customer profiles, using fee and rate data published by the providers (December 2026). The repo also includes two clearly labelled synthetic practice datasets.
+Competitive intelligence research comparing six Canadian banking and fintech providers across ten account products, using real product data, Excel benchmarking and strategic analysis. The repo also includes two clearly labelled synthetic practice datasets.
+
+## Research Report
+
+[Read the full competitive intelligence research report (PDF)](Canadian%20Banking%20%26%20Fintech%20Report.pdf)
 
 ## Question
 
@@ -54,9 +58,36 @@ All figures are net annual cost in CAD for the assumed profiles. A negative cost
 
 2. **EQ Notice Savings has the highest net gain: $25, $125 and $625 for the light, typical and heavy profiles.** The reason is its 2.50% rate. But EQ Notice and Tangerine Savings have no ATM or e-Transfer access, so they are not like-for-like with accounts you can spend from.
 
-3. **Big-bank savings accounts lose money once ATM withdrawals and e-Transfers are included.** RBC, TD and Scotia savings cost $783.50 to $816 a year for a typical customer. They have no monthly fee, but they charge for ATM use and e-Transfers, and their interest does not cover it.
+3. **Traditional-bank savings accounts generate a net cost when used for frequent direct transactions.** RBC, TD and Scotia savings accounts generate estimated annual net costs of $783.50 to $816 for the typical customer under the model assumptions. Transaction costs outweigh the interest earned.
 
 4. **The gap grows as activity grows.** Those same three savings accounts cost about $260 for a light customer and $1,722.50 to $1,997.50 for a heavy one. EQ Personal, a hybrid account, goes the other way: a net gain of $15 for a light customer and $339 for a heavy one.
+
+5. **Minimum-balance fee waivers can significantly reduce annual banking costs.** In the typical customer scenario, TD Every Day Chequing costs $120 annually compared with $227.40 at RBC Advantage Banking, primarily because the customer qualifies for TD's monthly fee waiver.
+
+
+## Strategic Recommendations
+
+### 1. Review account pricing and fee-waiver strategies
+
+Traditional banks should evaluate their monthly account fees, minimum-balance requirements and transaction charges to remain competitive with digital-first providers. However, any reduction in fees should consider its impact on revenue, customer retention and deposit growth.
+
+### 2. Develop savings products with greater flexibility
+
+Financial institutions could offer savings products that maintain competitive interest rates while providing customers with greater flexibility in accessing their funds.
+
+### 3. Align products with different customer needs
+
+Banks should consider customer balances, transaction frequency and banking preferences when designing and pricing account products. Offering different account options could help attract and retain customers with varying financial needs.
+
+### 4. Strengthen competitive differentiation
+
+Traditional banks could continue to leverage their branch networks, personalized customer service and broader financial product offerings, while improving their digital banking experience.
+
+Digital banks and fintech providers could strengthen their competitive position through affordable banking services, attractive interest rates and reliable customer support.
+
+### 5. Monitor the competitive landscape
+
+Financial institutions should regularly monitor competitor pricing, interest rate changes, product innovations, customer preferences and regulatory developments to identify emerging threats and opportunities.
 
 ## Limitations
 
@@ -66,9 +97,3 @@ All figures are net annual cost in CAD for the assumed profiles. A negative cost
 - ATM charges use an assumed $3 fee from the machine's owner.
 - Fees and rates change often. The figures are from December 2026 and may be out of date.
 - The synthetic workbooks contain invented data. Nothing in them is a finding about real banks.
-
-## Status and next steps
-
-**Done:** the real-data workbook and two synthetic practice workbooks.
-
-**In progress:** written report and executive presentation.
